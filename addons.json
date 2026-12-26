@@ -147,16 +147,6 @@
       ]
     },
     {
-      "name": "QuestAreaArrow",
-      "title": "Quest Area Arrow",
-      "sources": [
-        {
-          "kind": "github",
-          "ref": "BlackScorpion20/Quest-Area-Arrow-releases"
-        }
-      ]
-    },
-    {
       "name": "Questie",
       "sources": [
         {
@@ -217,16 +207,6 @@
         {
           "kind": "curseforge",
           "ref": "988370"
-        }
-      ]
-    },
-    {
-      "name": "TalentPath",
-      "title": "TalentPath",
-      "sources": [
-        {
-          "kind": "github",
-          "ref": "BlackScorpion20/TalentPath-releases"
         }
       ]
     },
