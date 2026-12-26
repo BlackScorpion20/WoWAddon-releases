@@ -138,7 +138,7 @@
     },
     {
       "name": "ProfessionMaster",
-      "title": "Profession Master - Guild Craft \u0026 Personal Trade Skills",
+      "title": "Profession Master - Guild Craft & Personal Trade Skills",
       "sources": [
         {
           "kind": "curseforge",
@@ -247,6 +247,16 @@
         {
           "kind": "curseforge",
           "ref": "324944"
+        }
+      ]
+    },
+    {
+      "name": "Zorn",
+      "title": "Zorn",
+      "sources": [
+        {
+          "kind": "github",
+          "ref": "BlackScorpion20/Zorn-releases"
         }
       ]
     }
